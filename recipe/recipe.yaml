@@ -1,5 +1,5 @@
 context:
-  version: "0.6.6"
+  version: "0.6.7"
 
 package:
   name: litterbox
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Gerharddc/Litterbox/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 192f8cb826f3a9b2cf74be52f2b9022e345e419b339feb1587a341f650abcd61
+  sha256: 56aa9bb517ed37294b11fe85d4b5da1bea369e46acf853210aeb5188a634706c
 
 build:
   number: 0
